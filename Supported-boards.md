@@ -1,2 +1,2 @@
-Orange Pi Plus2E
-Orange Pi PC
+* Orange Pi Plus2E
+* Orange Pi PC
